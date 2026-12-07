@@ -33,7 +33,7 @@ request-management back office. Key modules exercised:
   partners, newsletter
 - **Notifications & email system** — admin alerts, client status alerts, Brevo email delivery
 
-Full requirements are in [`docs/SRS-Kellana.docx`](docs/SRS-Kellana.docx).
+The requirements specification belongs to the client and is not published here; test cases reference requirement IDs only.
 
 ---
 
@@ -105,23 +105,20 @@ A GitHub-readable defect list — with reproduction detail for the top issues �
 ## Repository structure
 
 ```
-kellana-web-qa/
+kellana-web-QC/
 ├── README.md                       ← you are here
 ├── test-cases/
 │   └── Kellana_Web_Test_Cases.xlsx ← 474 cases: steps, expected/actual, execution, retest, regression
 ├── bug-reports/
 │   └── Kellana_Web_Bug_Report.xlsx ← full defect log
-├── reports/
-│   └── bug-report-summary.md       ← defect list rendered for GitHub
-└── docs/
-    └── SRS-Kellana.docx            ← software requirements specification (context)
+└── reports/
+    └── bug-report-summary.md       ← defect list rendered for GitHub
 ```
 
 ## How to read this repo
 
 1. Start with the **[defect summary](reports/bug-report-summary.md)** — it renders directly here on GitHub.
 2. Open **`test-cases/`** for the full test design and execution results (download to view in Excel).
-3. Use **`docs/SRS-Kellana.docx`** to see the requirements each case was written against.
 
 ## Tools & environment
 
